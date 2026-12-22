@@ -1,4 +1,11 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/((?!maintenance|images/|favicon|apple-touch-icon|robots\\.txt|sitemap\\.xml).*)",
+      "destination": "/maintenance",
+      "permanent": false
+    }
+  ]
 }
